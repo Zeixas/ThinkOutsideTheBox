@@ -1,0 +1,711 @@
+fileFormatVersion: 2
+guid: ca95dbe7acfe20440bc2d57cceb74f63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3544820776633491532
+    second: teacherspritesheet_0
+  - first:
+      213: 3714715968252449807
+    second: teacherspritesheet_1
+  - first:
+      213: 6344901106758826193
+    second: teacherspritesheet_2
+  - first:
+      213: 3761380261868194438
+    second: teacherspritesheet_3
+  - first:
+      213: -2500656274403599927
+    second: teacherspritesheet_4
+  - first:
+      213: -6172978783893028295
+    second: teacherspritesheet_5
+  - first:
+      213: 7660694087079123233
+    second: teacherspritesheet_6
+  - first:
+      213: -8639304929300784257
+    second: teacherspritesheet_7
+  - first:
+      213: -391231241220613338
+    second: teacherspritesheet_8
+  - first:
+      213: -8328145385747167252
+    second: teacherspritesheet_9
+  - first:
+      213: 6443212488223334116
+    second: teacherspritesheet_10
+  - first:
+      213: 2086876257567256710
+    second: teacherspritesheet_11
+  - first:
+      213: -4011779717323223180
+    second: teacherspritesheet_12
+  - first:
+      213: 1290736789810240541
+    second: teacherspritesheet_13
+  - first:
+      213: 4328958895785858497
+    second: teacherspritesheet_14
+  - first:
+      213: -2784811031336400957
+    second: teacherspritesheet_15
+  - first:
+      213: -507012797811694091
+    second: teacherspritesheet_16
+  - first:
+      213: -2018749677353759822
+    second: teacherspritesheet_17
+  - first:
+      213: 394140525296979089
+    second: teacherspritesheet_18
+  - first:
+      213: -5677253943598080402
+    second: teacherspritesheet_19
+  - first:
+      213: 7005798931495537837
+    second: teacherspritesheet_20
+  - first:
+      213: 32581716590690285
+    second: teacherspritesheet_21
+  - first:
+      213: 2346787364129885542
+    second: teacherspritesheet_22
+  - first:
+      213: -373134784145398167
+    second: teacherspritesheet_23
+  - first:
+      213: 8031935723119902410
+    second: teacherspritesheet_24
+  - first:
+      213: -4716126102324302683
+    second: teacherspritesheet_25
+  - first:
+      213: -670653029839880534
+    second: teacherspritesheet_26
+  - first:
+      213: 3644469138724525558
+    second: teacherspritesheet_27
+  - first:
+      213: 6188457135160147217
+    second: teacherspritesheet_28
+  - first:
+      213: 5385730734290738305
+    second: teacherspritesheet_29
+  - first:
+      213: 6605218279142520762
+    second: teacherspritesheet_30
+  - first:
+      213: -7952871743105286577
+    second: teacherspritesheet_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: teacherspritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 798
+        width: 293
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40e9af07bbb13130800000000000000
+      internalID: 3544820776633491532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 795
+        width: 293
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f049821ed725d8330800000000000000
+      internalID: 3714715968252449807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 798
+        width: 294
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8b75b90fd9d0850800000000000000
+      internalID: 6344901106758826193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 800
+        width: 293
+        height: 396
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c952d21e52eb4dd0800000000000000
+      internalID: -2500656274403599927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 797
+        width: 294
+        height: 419
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932880c708c255aa0800000000000000
+      internalID: -6172978783893028295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 800
+        width: 292
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12959412fa0405a60800000000000000
+      internalID: 7660694087079123233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 3047
+        y: 797
+        width: 289
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bdeb690f50b1880800000000000000
+      internalID: -8639304929300784257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 393
+        width: 293
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7ca9e1f1d5a59d0800000000000000
+      internalID: -2784811031336400957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 3052
+        y: 390
+        width: 293
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f56bd1fb8ab6f8f0800000000000000
+      internalID: -507012797811694091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 384
+        width: 295
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c89e138b4487500800000000000000
+      internalID: 394140525296979089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 394
+        width: 284
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac4a978209993160800000000000000
+      internalID: 7005798931495537837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1
+        width: 255
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f59c885f51c39230800000000000000
+      internalID: 3644469138724525558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 0
+        width: 258
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11db3f00af0d1e550800000000000000
+      internalID: 6188457135160147217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 1
+        width: 261
+        height: 382
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c9d496195fdba40800000000000000
+      internalID: 5385730734290738305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 393
+        width: 297
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f811ac21c00586429c3612b0b5cbcd0
+      internalID: -2018749677353759822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 361
+        width: 300
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f64d31cc3726845864080228b19d97
+      internalID: 32581716590690285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 361
+        width: 297
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc224497c391ed4c88ba2b1be7592ac
+      internalID: 2346787364129885542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 394
+        width: 294
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779f322b975f9f247936f260baea1fbf
+      internalID: -373134784145398167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 3070
+        y: 3
+        width: 258
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da769679dd74153438efa15db34948dd
+      internalID: 6605218279142520762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1
+        width: 289
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddadb282455868144818ea4d4c64ef0c
+      internalID: -7952871743105286577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teacherspritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1
+        width: 289
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e9dcc0983b5b4469a0e70e45dec209
+      internalID: -1297229290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b4ee7c080cfb24f48a2f1f55fa8b8eb3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      teacherspritesheet_0: 3544820776633491532
+      teacherspritesheet_1: 3714715968252449807
+      teacherspritesheet_10: 6443212488223334116
+      teacherspritesheet_11: 2086876257567256710
+      teacherspritesheet_12: -4011779717323223180
+      teacherspritesheet_13: 1290736789810240541
+      teacherspritesheet_14: 4328958895785858497
+      teacherspritesheet_15: -2784811031336400957
+      teacherspritesheet_16: -507012797811694091
+      teacherspritesheet_17: -2018749677353759822
+      teacherspritesheet_18: 394140525296979089
+      teacherspritesheet_19: -5677253943598080402
+      teacherspritesheet_2: 6344901106758826193
+      teacherspritesheet_20: 7005798931495537837
+      teacherspritesheet_21: 32581716590690285
+      teacherspritesheet_22: 2346787364129885542
+      teacherspritesheet_23: -373134784145398167
+      teacherspritesheet_24: 8031935723119902410
+      teacherspritesheet_25: -4716126102324302683
+      teacherspritesheet_26: -670653029839880534
+      teacherspritesheet_27: 3644469138724525558
+      teacherspritesheet_28: 6188457135160147217
+      teacherspritesheet_29: 5385730734290738305
+      teacherspritesheet_3: 3761380261868194438
+      teacherspritesheet_30: 6605218279142520762
+      teacherspritesheet_31: -7952871743105286577
+      teacherspritesheet_32: -1297229290
+      teacherspritesheet_33: -342485608
+      teacherspritesheet_4: -2500656274403599927
+      teacherspritesheet_5: -6172978783893028295
+      teacherspritesheet_6: 7660694087079123233
+      teacherspritesheet_7: -8639304929300784257
+      teacherspritesheet_8: -391231241220613338
+      teacherspritesheet_9: -8328145385747167252
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 8d4462e7d349efc4d8f097c1f1fff531
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8682077836146958516
+    second: Evil Professor_0
+  - first:
+      213: 5822864447204681607
+    second: Evil Professor_1
+  - first:
+      213: 9054786523703456249
+    second: Evil Professor_2
+  - first:
+      213: 7678302087425378093
+    second: Evil Professor_3
+  - first:
+      213: -74465427628203578
+    second: Evil Professor_4
+  - first:
+      213: 2472392454642640459
+    second: Evil Professor_5
+  - first:
+      213: -4570520679846681709
+    second: Evil Professor_6
+  - first:
+      213: 4894753870508456973
+    second: Evil Professor_7
+  - first:
+      213: 4782553008544074207
+    second: Evil Professor_8
+  - first:
+      213: 2418092683161777914
+    second: Evil Professor_9
+  - first:
+      213: 1632237966697587918
+    second: Evil Professor_10
+  - first:
+      213: 5009105977219656878
+    second: Evil Professor_11
+  - first:
+      213: 651837762230101947
+    second: Evil Professor_12
+  - first:
+      213: -2201796770254446571
+    second: Evil Professor_13
+  - first:
+      213: 1519906330529935313
+    second: Evil Professor_14
+  - first:
+      213: -4319965681956927159
+    second: Evil Professor_15
+  - first:
+      213: -8815928469993642905
+    second: Evil Professor_16
+  - first:
+      213: -664336745634042809
+    second: Evil Professor_17
+  - first:
+      213: -7128478136305720237
+    second: Evil Professor_18
+  - first:
+      213: 8751932077281101799
+    second: Evil Professor_19
+  - first:
+      213: 8696265400305810938
+    second: Evil Professor_20
+  - first:
+      213: -4478485370123635265
+    second: Evil Professor_21
+  - first:
+      213: 1760708600473450300
+    second: Evil Professor_22
+  - first:
+      213: 6046146568248818595
+    second: Evil Professor_23
+  - first:
+      213: 9017516695701367676
+    second: Evil Professor_24
+  - first:
+      213: -7577745631039873697
+    second: Evil Professor_25
+  - first:
+      213: -7918278241540229917
+    second: Evil Professor_26
+  - first:
+      213: 5051020261864642413
+    second: Evil Professor_27
+  - first:
+      213: -1751927428882912666
+    second: Evil Professor_28
+  - first:
+      213: -6114003878865866830
+    second: Evil Professor_29
+  - first:
+      213: -5613925394917841605
+    second: Evil Professor_30
+  - first:
+      213: -4894978322514005137
+    second: Evil Professor_31
+  - first:
+      213: -9206718667578839004
+    second: Evil Professor_32
+  - first:
+      213: 2869573845187347322
+    second: Evil Professor_33
+  - first:
+      213: 4232497083595964297
+    second: Evil Professor_34
+  - first:
+      213: -2657686197473680244
+    second: Evil Professor_35
+  - first:
+      213: 7918429615754092651
+    second: Evil Professor_36
+  - first:
+      213: 5172671993801908345
+    second: Evil Professor_37
+  - first:
+      213: 9201502428171184527
+    second: Evil Professor_38
+  - first:
+      213: -6921225596738311391
+    second: Evil Professor_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Evil Professor_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 53
+        width: 159
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f1b282530138780800000000000000
+      internalID: -8682077836146958516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Evil Professor_3
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 52
+        width: 158
+        height: 427
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27412f211fce8a60800000000000000
+      internalID: 7678302087425378093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Evil Professor_5
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 40
+        width: 168
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46a45496d3bf4220800000000000000
+      internalID: 2472392454642640459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Evil Professor_7
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 29
+        width: 177
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cff9236b8ade340800000000000000
+      internalID: 4894753870508456973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Evil Professor_8
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 38
+        width: 190
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9ceb94f9a0f5240800000000000000
+      internalID: 4782553008544074207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Evil Professor_9
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 44
+        width: 269
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af634d5db7ace8120800000000000000
+      internalID: 2418092683161777914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Evil Professor_10
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 58
+        width: 159
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec46ae168cfd6a610800000000000000
+      internalID: 1632237966697587918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ca3ca7a82dc4354d9c6cee7c0ece344
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Evil Professor_0: -8682077836146958516
+      Evil Professor_1: 5822864447204681607
+      Evil Professor_10: 1632237966697587918
+      Evil Professor_11: 5009105977219656878
+      Evil Professor_12: 651837762230101947
+      Evil Professor_13: -2201796770254446571
+      Evil Professor_14: 1519906330529935313
+      Evil Professor_15: -4319965681956927159
+      Evil Professor_16: -8815928469993642905
+      Evil Professor_17: -664336745634042809
+      Evil Professor_18: -7128478136305720237
+      Evil Professor_19: 8751932077281101799
+      Evil Professor_2: 9054786523703456249
+      Evil Professor_20: 8696265400305810938
+      Evil Professor_21: -4478485370123635265
+      Evil Professor_22: 1760708600473450300
+      Evil Professor_23: 6046146568248818595
+      Evil Professor_24: 9017516695701367676
+      Evil Professor_25: -7577745631039873697
+      Evil Professor_26: -7918278241540229917
+      Evil Professor_27: 5051020261864642413
+      Evil Professor_28: -1751927428882912666
+      Evil Professor_29: -6114003878865866830
+      Evil Professor_3: 7678302087425378093
+      Evil Professor_30: -5613925394917841605
+      Evil Professor_31: -4894978322514005137
+      Evil Professor_32: -9206718667578839004
+      Evil Professor_33: 2869573845187347322
+      Evil Professor_34: 4232497083595964297
+      Evil Professor_35: -2657686197473680244
+      Evil Professor_36: 7918429615754092651
+      Evil Professor_37: 5172671993801908345
+      Evil Professor_38: 9201502428171184527
+      Evil Professor_39: -6921225596738311391
+      Evil Professor_4: -74465427628203578
+      Evil Professor_5: 2472392454642640459
+      Evil Professor_6: -4570520679846681709
+      Evil Professor_7: 4894753870508456973
+      Evil Professor_8: 4782553008544074207
+      Evil Professor_9: 2418092683161777914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

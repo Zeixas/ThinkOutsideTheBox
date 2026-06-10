@@ -1,0 +1,347 @@
+fileFormatVersion: 2
+guid: fa015e31465706849930cabd0f4613b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8556651177427484451
+    second: ExplodingLocker_0
+  - first:
+      213: -5250882211343960331
+    second: ExplodingLocker_1
+  - first:
+      213: -2380773175016195177
+    second: ExplodingLocker_2
+  - first:
+      213: 8265306706831786093
+    second: ExplodingLocker_3
+  - first:
+      213: 3946396609516546468
+    second: ExplodingLocker_4
+  - first:
+      213: 3542814848597270636
+    second: ExplodingLocker_5
+  - first:
+      213: -480231641987984145
+    second: ExplodingLocker_6
+  - first:
+      213: -2493380614938848041
+    second: ExplodingLocker_7
+  - first:
+      213: 1782751395259344382
+    second: ExplodingLocker_8
+  - first:
+      213: -7178740003303481345
+    second: ExplodingLocker_9
+  - first:
+      213: -8745803167698882494
+    second: ExplodingLocker_10
+  - first:
+      213: -8983116740902360812
+    second: ExplodingLocker_11
+  - first:
+      213: 8124311767855285551
+    second: ExplodingLocker_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 130
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ExplodingLocker_0
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1768
+        width: 250
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f3e7929e45fb670800000000000000
+      internalID: 8556651177427484451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_1
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1768
+        width: 256
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6fc6bf27e1127b0800000000000000
+      internalID: -5250882211343960331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_2
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1768
+        width: 317
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b7164496bc5fed0800000000000000
+      internalID: -2380773175016195177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1011
+        width: 344
+        height: 483
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60cc5c88a444b270800000000000000
+      internalID: 8265306706831786093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_4
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1011
+        width: 355
+        height: 483
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a92a05beca64c630800000000000000
+      internalID: 3946396609516546468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_5
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 998
+        width: 338
+        height: 495
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60ae9b855b9a2130800000000000000
+      internalID: 3542814848597270636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_6
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 1011
+        width: 417
+        height: 489
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe45761bddfd559f0800000000000000
+      internalID: -480231641987984145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplodingLocker_8
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 576
+        width: 423
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5e345d2fa9db810800000000000000
+      internalID: 1782751395259344382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8797b4312032ed6458e58f0a40dd25d4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ExplodingLocker_0: 8556651177427484451
+      ExplodingLocker_1: -5250882211343960331
+      ExplodingLocker_10: -8745803167698882494
+      ExplodingLocker_11: -8983116740902360812
+      ExplodingLocker_12: 8124311767855285551
+      ExplodingLocker_2: -2380773175016195177
+      ExplodingLocker_3: 8265306706831786093
+      ExplodingLocker_4: 3946396609516546468
+      ExplodingLocker_5: 3542814848597270636
+      ExplodingLocker_6: -480231641987984145
+      ExplodingLocker_7: -2493380614938848041
+      ExplodingLocker_8: 1782751395259344382
+      ExplodingLocker_9: -7178740003303481345
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

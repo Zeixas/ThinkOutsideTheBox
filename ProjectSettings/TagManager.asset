@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - PlayerFeet
+  - Cat
+  - Trap
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Background
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Enemies
+  - Chair
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Invisible Platform
+    uniqueID: 2689240007
+    locked: 0
+  - name: Table Platform
+    uniqueID: 2279651483
+    locked: 0
+  - name: Enemies
+    uniqueID: 4051845995
+    locked: 0
+  - name: Player
+    uniqueID: 172448719
+    locked: 0
+  m_RenderingLayers:
+  - Default

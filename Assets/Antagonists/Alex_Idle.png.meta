@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: e0f025b3e8aa9c04597669ba2a48ef3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5862634743706810322
+    second: Alex animations_0
+  - first:
+      213: -1915788053139853306
+    second: Alex animations_1
+  - first:
+      213: 3053471159885662376
+    second: Alex animations_2
+  - first:
+      213: -1216832654756724859
+    second: Alex animations_3
+  - first:
+      213: -1242548951880463303
+    second: Alex animations_4
+  - first:
+      213: 6021838322816643880
+    second: Alex animations_5
+  - first:
+      213: 8622019416793057362
+    second: Alex animations_6
+  - first:
+      213: -2375355827289891875
+    second: Alex animations_7
+  - first:
+      213: 1678065094222297260
+    second: Alex animations_8
+  - first:
+      213: -7558458435117766186
+    second: Alex animations_9
+  - first:
+      213: -2319813380719414846
+    second: Alex animations_10
+  - first:
+      213: -3289849118461300989
+    second: Alex animations_11
+  - first:
+      213: -5028879006040972395
+    second: Alex animations_12
+  - first:
+      213: -4893340015843107591
+    second: Alex animations_13
+  - first:
+      213: 9024388904414887157
+    second: Alex animations_14
+  - first:
+      213: -2597596549887534047
+    second: Alex animations_15
+  - first:
+      213: 1987681593705754978
+    second: Alex animations_16
+  - first:
+      213: -267506945860650866
+    second: Alex animations_17
+  - first:
+      213: -8659890679212411513
+    second: Alex animations_18
+  - first:
+      213: -1727975534231566734
+    second: Alex animations_19
+  - first:
+      213: 1887174553443512353
+    second: Alex animations_20
+  - first:
+      213: 382928396651321713
+    second: Alex animations_21
+  - first:
+      213: 2349045672638009518
+    second: Alex animations_22
+  - first:
+      213: -1090431870414537399
+    second: Alex animations_23
+  - first:
+      213: -4256736527233647966
+    second: Alex animations_24
+  - first:
+      213: -5091134094106624077
+    second: Alex animations_25
+  - first:
+      213: 6343619882341402531
+    second: Alex animations_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 450
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Alex animations_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1629
+        width: 380
+        height: 746
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f6b7938ab1852d0800000000000000
+      internalID: -3289849118461300989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alex animations_12
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1637
+        width: 393
+        height: 735
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593228a2035d53ab0800000000000000
+      internalID: -5028879006040972395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alex animations_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 754
+        width: 399
+        height: 738
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc977e7e2d571cb0800000000000000
+      internalID: -4893340015843107591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alex animations_24
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 0
+        width: 423
+        height: 739
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aafecf7ea80de4c0800000000000000
+      internalID: -4256736527233647966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alex animations_25
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 0
+        width: 422
+        height: 739
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bff4e0f388a859b0800000000000000
+      internalID: -5091134094106624077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alex animations_26
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 754
+        width: 405
+        height: 738
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7801d4ca0190850800000000000000
+      internalID: 6343619882341402531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b1b5c56c69b69e4eae8714964cb689b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Alex animations_0: -5862634743706810322
+      Alex animations_1: -1915788053139853306
+      Alex animations_10: -2319813380719414846
+      Alex animations_11: -3289849118461300989
+      Alex animations_12: -5028879006040972395
+      Alex animations_13: -4893340015843107591
+      Alex animations_14: 9024388904414887157
+      Alex animations_15: -2597596549887534047
+      Alex animations_16: 1987681593705754978
+      Alex animations_17: -267506945860650866
+      Alex animations_18: -8659890679212411513
+      Alex animations_19: -1727975534231566734
+      Alex animations_2: 3053471159885662376
+      Alex animations_20: 1887174553443512353
+      Alex animations_21: 382928396651321713
+      Alex animations_22: 2349045672638009518
+      Alex animations_23: -1090431870414537399
+      Alex animations_24: -4256736527233647966
+      Alex animations_25: -5091134094106624077
+      Alex animations_26: 6343619882341402531
+      Alex animations_3: -1216832654756724859
+      Alex animations_4: -1242548951880463303
+      Alex animations_5: 6021838322816643880
+      Alex animations_6: 8622019416793057362
+      Alex animations_7: -2375355827289891875
+      Alex animations_8: 1678065094222297260
+      Alex animations_9: -7558458435117766186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,290 @@
+fileFormatVersion: 2
+guid: a8edce5f2568c694ea09b36f76cf1a3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1257339217723330092
+    second: Chair Breaking_0
+  - first:
+      213: -6428004698813709930
+    second: Chair Breaking_1
+  - first:
+      213: 3919613156591814530
+    second: Chair Breaking_2
+  - first:
+      213: -1004563391067929839
+    second: Chair Breaking_3
+  - first:
+      213: -4515590320371901610
+    second: Chair Breaking_4
+  - first:
+      213: -2351023995544533488
+    second: Chair Breaking_5
+  - first:
+      213: 6995106665056451227
+    second: Chair Breaking_6
+  - first:
+      213: 5109173877414010301
+    second: Chair Breaking_7
+  - first:
+      213: -8041148722246479607
+    second: Chair Breaking_8
+  - first:
+      213: 523213979573806125
+    second: Chair Breaking_9
+  - first:
+      213: -971379779105422194
+    second: Chair Breaking_10
+  - first:
+      213: 7441793089733444915
+    second: Chair Breaking_11
+  - first:
+      213: -1902336961516314884
+    second: Chair Breaking_12
+  - first:
+      213: -2488335615882212318
+    second: Chair Breaking_13
+  - first:
+      213: -5654681928680518052
+    second: Chair Breaking_14
+  - first:
+      213: -7397959729722305910
+    second: Chair Breaking_15
+  - first:
+      213: -4374192754855267284
+    second: Chair Breaking_16
+  - first:
+      213: 7741020234671874669
+    second: Chair Breaking_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chair Breaking_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 326
+        width: 154
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e019a5b57f27110800000000000000
+      internalID: 1257339217723330092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chair Breaking_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 329
+        width: 171
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691caa098c32bc6a0800000000000000
+      internalID: -6428004698813709930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chair Breaking_2
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 27
+        width: 218
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 1, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2874a9f1663456630800000000000000
+      internalID: 3919613156591814530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chair Breaking_3
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 25
+        width: 248
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 1}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113c8011be21f02f0800000000000000
+      internalID: -1004563391067929839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 50a76354f588d1f4d8af456d7cacf2b0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chair Breaking_0: 1257339217723330092
+      Chair Breaking_1: -6428004698813709930
+      Chair Breaking_10: -971379779105422194
+      Chair Breaking_11: 7441793089733444915
+      Chair Breaking_12: -1902336961516314884
+      Chair Breaking_13: -2488335615882212318
+      Chair Breaking_14: -5654681928680518052
+      Chair Breaking_15: -7397959729722305910
+      Chair Breaking_16: -4374192754855267284
+      Chair Breaking_17: 7741020234671874669
+      Chair Breaking_2: 3919613156591814530
+      Chair Breaking_3: -1004563391067929839
+      Chair Breaking_4: -4515590320371901610
+      Chair Breaking_5: -2351023995544533488
+      Chair Breaking_6: 6995106665056451227
+      Chair Breaking_7: 5109173877414010301
+      Chair Breaking_8: -8041148722246479607
+      Chair Breaking_9: 523213979573806125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

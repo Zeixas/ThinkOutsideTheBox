@@ -1,0 +1,419 @@
+fileFormatVersion: 2
+guid: 585734962571a25488b4d1ff2c4adb2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3926266436699374059
+    second: Start and Exit_0
+  - first:
+      213: -8339197976593101729
+    second: Start and Exit_1
+  - first:
+      213: 3011617988635391231
+    second: Start and Exit_2
+  - first:
+      213: -3954679257699183119
+    second: Start and Exit_3
+  - first:
+      213: 6117711610902668331
+    second: Start and Exit_4
+  - first:
+      213: 808230684973646486
+    second: Start and Exit_5
+  - first:
+      213: 665157050692734431
+    second: Start and Exit_6
+  - first:
+      213: -9093705914880673830
+    second: Start and Exit_7
+  - first:
+      213: -234065975528773766
+    second: Start and Exit_8
+  - first:
+      213: 3132600863804919761
+    second: Start and Exit_9
+  - first:
+      213: 6713830073693130156
+    second: Start and Exit_10
+  - first:
+      213: 6433159689327685065
+    second: Start and Exit_11
+  - first:
+      213: 5322111883437210462
+    second: Start and Exit_12
+  - first:
+      213: 8872461594416087907
+    second: Start and Exit_13
+  - first:
+      213: 209157097136869654
+    second: Start and Exit_14
+  - first:
+      213: 6716575075427433224
+    second: Start and Exit_15
+  - first:
+      213: -1225580070912034513
+    second: Start and Exit_16
+  - first:
+      213: 5574322572756534306
+    second: Start and Exit_17
+  - first:
+      213: 5673648136643136772
+    second: Start and Exit_18
+  - first:
+      213: -3272881360439096842
+    second: Start and Exit_19
+  - first:
+      213: -491581744025452849
+    second: Start and Exit_20
+  - first:
+      213: -908898331858975430
+    second: Start and Exit_21
+  - first:
+      213: -8785949541419913461
+    second: Start and Exit_22
+  - first:
+      213: 8148020360035383997
+    second: Start and Exit_23
+  - first:
+      213: 9081132973766783763
+    second: Start and Exit_24
+  - first:
+      213: -9108782723200334841
+    second: Start and Exit_25
+  - first:
+      213: -1939761802944127727
+    second: Start and Exit_26
+  - first:
+      213: 1928824047402268887
+    second: Start and Exit_27
+  - first:
+      213: -6463634138831153838
+    second: Start and Exit_28
+  - first:
+      213: -2173572130059653138
+    second: Start and Exit_29
+  - first:
+      213: -1756881083878092103
+    second: Start and Exit_30
+  - first:
+      213: -7788758133083772644
+    second: Start and Exit_31
+  - first:
+      213: -798887807430952542
+    second: Start and Exit_32
+  - first:
+      213: 4776268486856069466
+    second: Start and Exit_33
+  - first:
+      213: -7764939183375479849
+    second: Start and Exit_34
+  - first:
+      213: 4954643860967737912
+    second: Start and Exit_35
+  - first:
+      213: -3303550192097920123
+    second: Start and Exit_36
+  - first:
+      213: -4315845056815816791
+    second: Start and Exit_37
+  - first:
+      213: 733285896668712483
+    second: Start and Exit_38
+  - first:
+      213: -6868866060723656565
+    second: Start and Exit_39
+  - first:
+      213: 1038531193558102417
+    second: Start and Exit_40
+  - first:
+      213: -8091954628842356334
+    second: Start and Exit_41
+  - first:
+      213: -6937462091749717914
+    second: Start and Exit_42
+  - first:
+      213: 1697590041010735356
+    second: Start and Exit_43
+  - first:
+      213: -6756939640648353795
+    second: Start and Exit_44
+  - first:
+      213: -3268506064523687687
+    second: Start and Exit_45
+  - first:
+      213: -3421485172723020192
+    second: Start and Exit_46
+  - first:
+      213: -693256405651236197
+    second: Start and Exit_47
+  - first:
+      213: -6320532348201985287
+    second: Start and Exit_48
+  - first:
+      213: -4094047087394551520
+    second: Start and Exit_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Start and Exit_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 186
+        width: 367
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ebef26a791389c0800000000000000
+      internalID: -3926266436699374059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start and Exit_1
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 186
+        width: 366
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c038d8f97354c80800000000000000
+      internalID: -8339197976593101729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start and Exit_2
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 50
+        width: 365
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4f9cbba9a6bc920800000000000000
+      internalID: 3011617988635391231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Start and Exit_3
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 51
+        width: 365
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f51c3cfa282e19c0800000000000000
+      internalID: -3954679257699183119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: efe8e4513dca7184c8b443350ba6055e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Start and Exit_0: -3926266436699374059
+      Start and Exit_1: -8339197976593101729
+      Start and Exit_10: 6713830073693130156
+      Start and Exit_11: 6433159689327685065
+      Start and Exit_12: 5322111883437210462
+      Start and Exit_13: 8872461594416087907
+      Start and Exit_14: 209157097136869654
+      Start and Exit_15: 6716575075427433224
+      Start and Exit_16: -1225580070912034513
+      Start and Exit_17: 5574322572756534306
+      Start and Exit_18: 5673648136643136772
+      Start and Exit_19: -3272881360439096842
+      Start and Exit_2: 3011617988635391231
+      Start and Exit_20: -491581744025452849
+      Start and Exit_21: -908898331858975430
+      Start and Exit_22: -8785949541419913461
+      Start and Exit_23: 8148020360035383997
+      Start and Exit_24: 9081132973766783763
+      Start and Exit_25: -9108782723200334841
+      Start and Exit_26: -1939761802944127727
+      Start and Exit_27: 1928824047402268887
+      Start and Exit_28: -6463634138831153838
+      Start and Exit_29: -2173572130059653138
+      Start and Exit_3: -3954679257699183119
+      Start and Exit_30: -1756881083878092103
+      Start and Exit_31: -7788758133083772644
+      Start and Exit_32: -798887807430952542
+      Start and Exit_33: 4776268486856069466
+      Start and Exit_34: -7764939183375479849
+      Start and Exit_35: 4954643860967737912
+      Start and Exit_36: -3303550192097920123
+      Start and Exit_37: -4315845056815816791
+      Start and Exit_38: 733285896668712483
+      Start and Exit_39: -6868866060723656565
+      Start and Exit_4: 6117711610902668331
+      Start and Exit_40: 1038531193558102417
+      Start and Exit_41: -8091954628842356334
+      Start and Exit_42: -6937462091749717914
+      Start and Exit_43: 1697590041010735356
+      Start and Exit_44: -6756939640648353795
+      Start and Exit_45: -3268506064523687687
+      Start and Exit_46: -3421485172723020192
+      Start and Exit_47: -693256405651236197
+      Start and Exit_48: -6320532348201985287
+      Start and Exit_49: -4094047087394551520
+      Start and Exit_5: 808230684973646486
+      Start and Exit_50: 1895318924
+      Start and Exit_6: 665157050692734431
+      Start and Exit_7: -9093705914880673830
+      Start and Exit_8: -234065975528773766
+      Start and Exit_9: 3132600863804919761
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
