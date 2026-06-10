@@ -41,6 +41,6 @@ You play as Jose, navigating through highly dangerous, unpredictable school envi
 ## 🛠️ Installation & Execution
 To play the standalone build of the game:
 1. Download or clone this repository.
-2. Navigate to your build directory.
+2. Build the project on unity.
 3. Launch `Think Outside The Box.exe`.
 
